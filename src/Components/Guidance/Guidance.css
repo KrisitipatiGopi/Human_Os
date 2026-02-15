@@ -1,0 +1,118 @@
+/* Main Container */
+.bv-container {
+  width: 100%;
+  height: 100%;
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow-y: auto;
+  background-color: #f4f6f9;
+}
+
+/* Title */
+.bv-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #1e1e2f;
+}
+
+/* Intro */
+.bv-intro {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Sections */
+.bv-section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.bv-section h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #222;
+  border-left: 4px solid #1e1e2f;
+  padding-left: 10px;
+}
+
+/* Ordered List */
+.bv-list {
+  margin-left: 20px;
+}
+
+.bv-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* Categories */
+.bv-categories {
+  margin-left: 20px;
+}
+
+.bv-categories li {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* Flow Section */
+.bv-flow {
+  margin: 20px 0;
+  padding: 15px;
+  background: #eef2ff;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-weight: 500;
+  color: #333;
+}
+
+.bv-flow span {
+  background: #dbe4ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Note */
+.bv-note {
+  margin-top: 10px;
+  font-style: italic;
+  color: #555;
+}
+
+/* Philosophy Section */
+.bv-philosophy {
+  text-align: center;
+  background: #1e1e2f;
+  color: white;
+  font-weight: 500;
+}
+
+.bv-philosophy p {
+  margin: 8px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .bv-title {
+    font-size: 24px;
+  }
+
+  .bv-section {
+    padding: 15px;
+  }
+
+  .bv-flow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

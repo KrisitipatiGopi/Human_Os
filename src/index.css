@@ -1,0 +1,37 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main Wrapper */
+.mainContainer {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Bottom Layout */
+.bottomContainer {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+/* Right Side */
+.rightContainer {
+  width: 75%;
+  padding: 20px;
+}
+
+/* 🔥 Mobile Responsive */
+@media (max-width: 768px) {
+
+  .bottomContainer {
+    flex-direction: column;
+  }
+
+  .rightContainer {
+    width: 100%;
+  }
+}

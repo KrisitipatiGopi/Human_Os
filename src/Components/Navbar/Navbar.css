@@ -1,0 +1,58 @@
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(0, 1, 2);
+  border-radius: 10px;
+  color: white;
+}
+
+.home a {
+  font-size: 20px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navContainer h3:hover {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.rightNav {
+  display: flex;
+  gap: 10px;
+  padding: 5px;
+}
+
+.menuIcon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.rightNav a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* Mobile only */
+@media (max-width: 768px) {
+  .menuIcon {
+    display: block;
+  }
+
+  .rightNav a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+
+  .navContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

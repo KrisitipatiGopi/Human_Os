@@ -1,0 +1,87 @@
+/* Wrapper */
+.learn-wrapper {
+  width: 100%;
+  height: 100%;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-y: auto;
+  background-color: #f4f6f9;
+}
+
+/* Card */
+.learn-card {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.learn-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #1e1e2f;
+}
+
+/* Sections */
+.learn-section {
+  margin-bottom: 35px;
+}
+
+.learn-section h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #222;
+  border-left: 4px solid #1e1e2f;
+  padding-left: 10px;
+}
+
+.learn-section h3 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* Paragraph */
+.learn-section p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Lists */
+.learn-section ul {
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+.learn-section li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+/* Highlight Box */
+.learn-highlight {
+  background: #eef2ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  border-left: 4px solid #4c6ef5;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .learn-card {
+    padding: 25px;
+  }
+
+  .learn-title {
+    font-size: 24px;
+  }
+}

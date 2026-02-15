@@ -1,0 +1,58 @@
+.leftContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 25%;
+    border: 1px solid gray;
+    padding: 5px;
+    height: 100vh;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+}
+.leftContainer h2{
+    padding: 9px;
+    border: 1px solid white;
+    width: 100%;
+    cursor: pointer;
+}
+
+.leftContainer h2:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.leftContainer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+  .bottomContainer {
+    flex-direction: column;
+  }
+
+  .leftContainer {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 250px;
+    height: 100%;
+    transition: 0.3s;
+  }
+
+  .leftContainer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+  .leftContainer.active {
+    left: 0;
+  }
+}

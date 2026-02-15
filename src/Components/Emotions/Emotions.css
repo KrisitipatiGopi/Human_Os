@@ -1,0 +1,132 @@
+.emotions-container {
+  padding: 50px 60px;
+  background: linear-gradient(180deg, #f0f9ff, #fff7ed);
+  height: 100%;
+  overflow-y: auto;
+  font-family: "Inter", system-ui, sans-serif;
+  color: #1f2937;
+}
+
+/* Main Title */
+.emotions-title {
+  font-size: 42px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+}
+
+/* Intro */
+.emotions-intro {
+  font-size: 19px;
+  line-height: 1.8;
+  max-width: 900px;
+  color: #374151;
+}
+
+/* Section */
+.emotion-section {
+  margin-top: 48px;
+  max-width: 960px;
+}
+
+/* Section headings */
+.emotion-section h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 14px;
+}
+
+/* Sub headings */
+.emotion-section h3 {
+  font-size: 19px;
+  font-weight: 600;
+  color: #0f766e;
+  margin-top: 22px;
+}
+
+/* Lists */
+.emotion-section ul {
+  margin-left: 22px;
+  margin-top: 10px;
+  line-height: 1.75;
+}
+
+/* Color cards */
+.emotion-box {
+  margin-top: 24px;
+  padding: 24px 28px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff, #f1f5f9);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid transparent;
+}
+
+.emotion-box.anger {
+  border-color: #f97316;
+}
+
+.emotion-box.stress {
+  border-color: #06b6d4;
+}
+
+.emotion-box.sorrow {
+  border-color: #8b5cf6;
+}
+
+.emotion-box.guilt {
+  border-color: #22c55e;
+}
+
+/* Quotes */
+blockquote {
+  margin: 18px 0;
+  padding: 14px 18px;
+  background: #fef3c7;
+  border-left: 5px solid #f59e0b;
+  border-radius: 10px;
+  font-style: italic;
+}
+
+/* Divider */
+.emotion-divider {
+  margin: 60px 0 40px;
+  height: 2px;
+  background: linear-gradient(to right, #60a5fa, #a78bfa, #fb7185);
+  border-radius: 10px;
+}
+
+/* Core rule */
+.core-rule {
+  margin-top: 60px;
+  padding: 32px;
+  background: linear-gradient(135deg, #22c55e, #3b82f6);
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 18px;
+  box-shadow: 0 16px 36px rgba(59, 130, 246, 0.3);
+}
+
+/* Final message */
+.final-note {
+  margin-top: 36px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #7c3aed;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .emotions-container {
+    padding: 32px 24px;
+  }
+
+  .emotions-title {
+    font-size: 32px;
+  }
+}

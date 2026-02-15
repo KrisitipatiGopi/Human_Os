@@ -1,0 +1,5 @@
+.rightContainer{
+    width: 75%;
+    overflow-y: auto;
+    height: 100vh;
+}

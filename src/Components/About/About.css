@@ -1,0 +1,138 @@
+/* Main Container */
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  line-height: 1.7;
+  color: #333;
+  background-color: #f4f6f9;
+  overflow-y: auto;
+}
+
+/* Header Section */
+.about-header {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Profile Image */
+.profile-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+/* Header Text */
+.about-text {
+  flex: 1;
+}
+
+.about-lead {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.about-highlight {
+  font-weight: bold;
+  font-size: 18px;
+  color: #1e1e2f;
+}
+
+/* Section Title */
+.section-title {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #1e1e2f;
+  border-bottom: 3px solid #1e1e2f;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Books Container */
+.books-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+/* Book Card */
+.book-card {
+  width: 220px;
+  text-align: center;
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.book-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.book-card p {
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Bold Section */
+.about-bold {
+  font-weight: 600;
+  font-size: 18px;
+  margin-top: 25px;
+}
+
+/* Line Section */
+.about-lines {
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* Final Invite */
+.about-invite {
+  margin-top: 25px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #1e1e2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .books-container {
+    justify-content: center;
+  }
+
+  .book-card {
+    width: 90%;
+  }
+}

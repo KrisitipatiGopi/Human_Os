@@ -1,0 +1,37 @@
+.home-container {
+  height: 100%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+.home-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.home-subtitle {
+  font-size: 20px;
+  color: #cbd5f5;
+}
+
+.home-text {
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #d1d5db;
+}
+
+.home-highlight {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #22c55e;
+}
